@@ -1,0 +1,18 @@
+git config --global user.name
+git config --global user.email
+
+git config --global --unset user.name
+git config --global --unset user.email
+
+git config --global user.name "Your Name"
+git config --global user.email "your-email@gmail.com"
+
+git config --global --list
+
+git config --global --unset user.name
+git config --global --unset user.email
+
+git config --global user.name "Your Name"
+git config --global user.email "your-email@gmail.com"
+
+git config --global --list
